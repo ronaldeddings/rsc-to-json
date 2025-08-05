@@ -60,10 +60,10 @@
   },
   "repository": {
     "type": "git",
-    "url": ""
+    "url": "git+https://github.com/ronaldeddings/rsc-to-json.git"
   },
   "bugs": {
-    "url": ""
+    "url": "https://github.com/ronaldeddings/rsc-to-json/issues"
   },
-  "homepage": ""
+  "homepage": "https://github.com/ronaldeddings/rsc-to-json#readme"
 }
