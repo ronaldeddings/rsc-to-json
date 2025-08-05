@@ -1,0 +1,27 @@
+# Source files (we ship dist)
+src/
+tests/
+examples/
+
+# Config files
+.gitignore
+.eslintrc.js
+.prettierrc
+jest.config.js
+tsconfig.*.json
+!tsconfig.json
+
+# Development
+node_modules/
+coverage/
+*.log
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+.travis.yml
